@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+}
+
+/* Header */
+.header {
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+}
+
+.header h1 {
+  color: #16a34a;
+}
+
+.header nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: #16a34a;
+}
+
+/* Section */
+.section {
+  min-height: 80vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 100px;
+}
+
+.section h2 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.section p {
+  font-size: 20px;
+  width: 500px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.section button {
+  width: 180px;
+  padding: 15px;
+  border: none;
+  background: #16a34a;
+  color: white;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.section button:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+}
+
+/* Footer */
+.footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 35px;
+  font-size: 16px;
+}
